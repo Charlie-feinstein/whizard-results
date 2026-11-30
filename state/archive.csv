@@ -2232,7 +2232,7 @@ NFL,Derivatives,Team Total,Over,nfl|derivatives|2026_12_CHI_DET|period|team_tota
 NFL,Derivatives,Q4 Total,Under,nfl|derivatives|2026_12_CHI_DET|period|totals_q4|Under|15.5|draftkings,nfl|2026_12_CHI_DET,2026-11-26,draftkings,-105,1.95238,0.77415,V,0,0,0.477574,0.478475,0.00090059,0.00188576,0.0793592,False
 NFL,Derivatives,Team Total,Under,nfl|derivatives|2026_12_KC_BUF|period|team_totals:BUF|Under|25.5|betmgm,nfl|2026_12_KC_BUF,2026-11-26,betmgm,-110,1.90909,1.48409,,0,0,0.502337,,,,0.105196,False
 NFL,Derivatives,H2 Total,Under,nfl|derivatives|2026_12_KC_BUF|period|totals_h2|Under|23.5|betrivers,nfl|2026_12_KC_BUF,2026-11-26,betrivers,-117,1.8547,0.903331,,0,0,0.511441,,,,0.0890593,False
-NFL,Derivatives,H2 Spread,Underdog,nfl|derivatives|2026_12_PHI_DAL|period|spreads_h2|away|4.5|fanduel,nfl|2026_12_PHI_DAL,2026-11-26,fanduel,-110,1.90909,1.00431,,0,0,0.5,,,,0.0804667,False
+NFL,Derivatives,H2 Spread,Underdog,nfl|derivatives|2026_12_PHI_DAL|period|spreads_h2|away|4.5|fanduel,nfl|2026_12_PHI_DAL,2026-11-26,fanduel,-110,1.90909,1.00431,V,0,0,0.5,,,,0.0804667,False
 NFL,Derivatives,H2 Total,Over,nfl|derivatives|2026_12_DEN_PIT|period|totals_h2|Over|18.5|betrivers,nfl|2026_12_DEN_PIT,2026-11-27,betrivers,-108,1.92593,0.993199,,0,0,0.491964,,,,0.0838357,False
 NFL,Derivatives,H1 Spread,Favorite,nfl|derivatives|2026_12_LV_CLE|period|spreads_h1|home|-3.5|betrivers,nfl|2026_12_LV_CLE,2026-11-29,betrivers,104,2.04,0.894711,,0,0,0.462472,0.493137,0.0306646,0.0663059,0.0817612,False
 NFL,Derivatives,Team Total,Under,nfl|derivatives|2026_12_LV_CLE|period|team_totals:CLE|Under|23.5|betonlineag,nfl|2026_12_LV_CLE,2026-11-29,betonlineag,-115,1.86957,1.17811,,0,0,0.5,0.533684,0.0336835,0.067367,0.0998,False
