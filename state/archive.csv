@@ -2364,8 +2364,8 @@ NFL,Derivatives,Team Total,Under,nfl|derivatives|2026_12_CAR_TB|period|team_tota
 NFL,Derivatives,H1 Total,Under,nfl|derivatives|2026_12_CAR_TB|period|totals_h1|Under|21.5|betrivers,nfl|2026_12_CAR_TB,2026-11-30,betrivers,-109,1.91743,2.35796,L,-1,-2.35796,0.494261,0.496557,0.00229591,0.00464513,0.172106,False
 NFL,Derivatives,Q1 Total,Under,nfl|derivatives|2026_12_CAR_TB|period|totals_q1|Under|7.5|fanduel,nfl|2026_12_CAR_TB,2026-11-30,fanduel,-116,1.86207,1.25227,W,0.862069,1.07954,0.511522,0.506912,-0.00461003,-0.00901239,0.123045,False
 NFL,Derivatives,Q2 Total,Under,nfl|derivatives|2026_12_CAR_TB|period|totals_q2|Under|13.5|fanduel,nfl|2026_12_CAR_TB,2026-11-30,fanduel,-136,1.73529,0.1346,L,-1,-0.1346,0.551336,0.536508,-0.0148282,-0.026895,0.0969641,False
-NFL,Derivatives,H1 Spread,Underdog,nfl|derivatives|2026_13_KC_LA|period|spreads_h1|home|0.5|draftkings,nfl|2026_13_KC_LA,2026-12-03,draftkings,-112,1.89286,0.965096,,0,0,0.505822,,,,0.0764115,False
-NFL,Derivatives,Team Total,Over,nfl|derivatives|2026_13_KC_LA|period|team_totals:LA|Over|20.5|betonlineag,nfl|2026_13_KC_LA,2026-12-03,betonlineag,-120,1.83333,1.35461,,0,0,0.511204,,,,0.107196,False
+NFL,Derivatives,H1 Spread,Underdog,nfl|derivatives|2026_13_KC_LA|period|spreads_h1|home|0.5|draftkings,nfl|2026_13_KC_LA,2026-12-03,draftkings,-112,1.89286,0.965096,,0,0,0.505822,0.513927,0.0081053,0.016024,0.0764115,False
+NFL,Derivatives,Team Total,Over,nfl|derivatives|2026_13_KC_LA|period|team_totals:LA|Over|20.5|betonlineag,nfl|2026_13_KC_LA,2026-12-03,betonlineag,-120,1.83333,1.35461,,0,0,0.511204,0.5,-0.011204,-0.0219169,0.107196,False
 NFL,Derivatives,H2 Total,Over,nfl|derivatives|2026_13_KC_LA|period|totals_h2|Over|21.5|betrivers,nfl|2026_13_KC_LA,2026-12-03,betrivers,-104,1.96154,1.30575,,0,0,0.481687,,,,0.103946,False
 NFL,Derivatives,H1 Spread,Underdog,nfl|derivatives|2026_13_BUF_NE|period|spreads_h1|home|6.5|fanduel,nfl|2026_13_BUF_NE,2026-12-06,fanduel,100,2,1.58461,,0,0,0.476771,,,,0.118396,False
 NFL,Derivatives,Q1 Spread,Underdog,nfl|derivatives|2026_13_BUF_NE|period|spreads_q1|home|1.5|betrivers,nfl|2026_13_BUF_NE,2026-12-06,betrivers,112,2.12,0.681852,,0,0,0.443606,,,,0.076294,False
@@ -2607,7 +2607,7 @@ NFL,Mainlines,Total,Over,nfl|main|2026_12_WAS_ARI|totals|over|41.0|circasports,n
 NFL,Mainlines,Moneyline,Underdog,nfl|main|2026_12_CAR_TB|h2h|away|0.0|betonlineag,nfl|2026_12_CAR_TB,2026-11-30,betonlineag,140,2.4,0.44359,W,1.4,0.621026,0.399123,0.358917,-0.0402053,-0.100734,0.10951,False
 NFL,Mainlines,Spread,Underdog,nfl|main|2026_12_CAR_TB|spreads|away|2.5|betonlineag,nfl|2026_12_CAR_TB,2026-11-30,betonlineag,106,2.06,1.38719,W,1.06,1.47042,0.463209,0.464455,0.00124691,0.00269189,0.106791,False
 NFL,Mainlines,Total,Under,nfl|main|2026_12_CAR_TB|totals|under|43.5|fanduel,nfl|2026_12_CAR_TB,2026-11-30,fanduel,-105,1.95238,1.49991,L,-1,-1.49991,0.488396,0.488396,0,0,0.110479,False
-NFL,Mainlines,Moneyline,Underdog,nfl|main|2026_13_KC_LA|h2h|home|0.0|betonlineag,nfl|2026_13_KC_LA,2026-12-03,betonlineag,121,2.21,0.382988,,0,0,0.432519,,,,0.0944955,False
+NFL,Mainlines,Moneyline,Underdog,nfl|main|2026_13_KC_LA|h2h|home|0.0|betonlineag,nfl|2026_13_KC_LA,2026-12-03,betonlineag,121,2.21,0.382988,,0,0,0.432519,0.472161,0.0396416,0.0916529,0.0944955,False
 NFL,Mainlines,Spread,Underdog,nfl|main|2026_13_KC_LA|spreads|home|2.0|lowvig,nfl|2026_13_KC_LA,2026-12-03,lowvig,104,2.04,1.41714,,0,0,0.477395,,,,0.0983914,False
 NFL,Mainlines,Total,Over,nfl|main|2026_13_KC_LA|totals|over|43.5|fanduel,nfl|2026_13_KC_LA,2026-12-03,fanduel,-108,1.92593,1.15868,,0,0,0.495359,,,,0.0898657,False
 NFL,Mainlines,Moneyline,Underdog,nfl|main|2026_13_BUF_NE|h2h|home|0.0|betrivers,nfl|2026_13_BUF_NE,2026-12-06,betrivers,430,5.3,0.344654,,0,0,0.158704,,,,0.129357,False
@@ -4112,11 +4112,11 @@ NFL,Props,Pass Rush Yds,Over,nfl|props|2026_13_KC_LA|props|pass_rush_yds|00-0026
 NFL,Props,Pass Rush Yds,Alt Over,nfl|props|2026_13_KC_LA|props|pass_rush_yds|00-0026498|Over|239.5|williamhill_us,nfl|2026_13_KC_LA,2026-12-03,williamhill_us,159,2.59,1.42563,,0,0,,,,,0.187404,False
 NFL,Props,Pass Yds,Over,nfl|props|2026_13_KC_LA|props|pass_yds|00-0026498|Over|208.5|betrivers,nfl|2026_13_KC_LA,2026-12-03,betrivers,-114,1.87719,1.21511,,0,0,0.496651,,,,0.182576,False
 NFL,Props,Pass Yds,Alt Over,nfl|props|2026_13_KC_LA|props|pass_yds|00-0026498|Over|249.5|betrivers,nfl|2026_13_KC_LA,2026-12-03,betrivers,255,3.55,1.35612,,0,0,,,,,0.208586,False
-NFL,Props,Reception Yds,Over,nfl|props|2026_13_KC_LA|props|reception_yds|00-0039894|Over|17.5|betrivers,nfl|2026_13_KC_LA,2026-12-03,betrivers,-120,1.83333,0.747349,,0,0,0.508901,,,,0.222599,False
+NFL,Props,Reception Yds,Over,nfl|props|2026_13_KC_LA|props|reception_yds|00-0039894|Over|17.5|betrivers,nfl|2026_13_KC_LA,2026-12-03,betrivers,-120,1.83333,0.747349,,0,0,0.508901,0.508901,0,0,0.222599,False
 NFL,Props,Reception Yds,Alt Over,nfl|props|2026_13_KC_LA|props|reception_yds|00-0039894|Over|29.5|betrivers,nfl|2026_13_KC_LA,2026-12-03,betrivers,205,3.05,1.63287,,0,0,,,,,0.235006,False
-NFL,Props,Reception Yds,Under,nfl|props|2026_13_KC_LA|props|reception_yds|00-0040890|Under|13.5|betonlineag,nfl|2026_13_KC_LA,2026-12-03,betonlineag,-106,1.9434,0.847241,,0,0,0.481942,,,,0.223808,False
-NFL,Props,Receptions,Under,nfl|props|2026_13_KC_LA|props|receptions|00-0038997|Under|3.5|fanduel,nfl|2026_13_KC_LA,2026-12-03,fanduel,-114,1.87719,0.971832,,0,0,0.5,,,,0.234125,False
-NFL,Props,Receptions,Over,nfl|props|2026_13_KC_LA|props|receptions|00-0039894|Over|2.5|draftkings,nfl|2026_13_KC_LA,2026-12-03,draftkings,131,2.31,0.257182,,0,0,0.400094,,,,0.162781,False
+NFL,Props,Reception Yds,Under,nfl|props|2026_13_KC_LA|props|reception_yds|00-0040890|Under|13.5|betonlineag,nfl|2026_13_KC_LA,2026-12-03,betonlineag,-106,1.9434,0.847241,,0,0,0.481942,0.496605,0.0146629,0.0304246,0.223808,False
+NFL,Props,Receptions,Under,nfl|props|2026_13_KC_LA|props|receptions|00-0038997|Under|3.5|fanduel,nfl|2026_13_KC_LA,2026-12-03,fanduel,-114,1.87719,0.971832,,0,0,0.5,0.5,0,0,0.234125,False
+NFL,Props,Receptions,Over,nfl|props|2026_13_KC_LA|props|receptions|00-0039894|Over|2.5|draftkings,nfl|2026_13_KC_LA,2026-12-03,draftkings,131,2.31,0.257182,,0,0,0.400094,0.389639,-0.0104556,-0.0261329,0.162781,False
 NFL,Props,Rush Attempts,Under,nfl|props|2026_13_KC_LA|props|rush_attempts|00-0039738|Under|15.5|bovada,nfl|2026_13_KC_LA,2026-12-03,bovada,100,2,0.306372,,0,0,0.466316,,,,0.167934,False
 NFL,Props,Anytime TD,Yes,nfl|props|2026_13_BUF_NE|props|anytime_td|00-0033555|Yes|0.5|fanatics,nfl|2026_13_BUF_NE,2026-12-06,fanatics,650,7.5,0.437876,,0,0,,,,,0.0899167,False
 NFL,Props,Pass Completions,Over,nfl|props|2026_13_BUF_NE|props|pass_completions|00-0038476|Over|16.5|bovada,nfl|2026_13_BUF_NE,2026-12-06,bovada,-110,1.90909,0.884689,,0,0,0.488796,,,,0.157099,False
