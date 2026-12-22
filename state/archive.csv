@@ -1033,6 +1033,30 @@ CFB,CFB,Team Total,Over,cfb|401869532|team_totals|Over|North Texas|Hard Rock Bet
 CFB,CFB,Team Total,Over,cfb|401869534|team_totals|Over|UCLA|theScore Bet,cfb|401869534,2026-12-05,theScore Bet,-115,1.86957,0.9286,W,0.869565,0.807478,0.5,0.605456,0.105456,0.210912,0.14286,False
 CFB,CFB,Moneyline,Underdog,cfb|401869545|h2h|Texas||theScore Bet,cfb|401869545,2026-12-05,theScore Bet,300,4,0.3755,L,-1,-0.3755,0.217648,0.26369,0.0460418,0.211542,0.102752,False
 CFB,CFB,Spread,Underdog,cfb|401869545|spreads|Texas||theScore Bet,cfb|401869545,2026-12-05,theScore Bet,-110,1.90909,1.141,L,-1,-1.141,0.5,0.575249,0.0752488,0.150498,0.11074,False
+CFB,CFB,Spread,Favorite,cfb|401932016|spreads|Fresno State||Hard Rock Bet,cfb|401932016,2026-12-16,Hard Rock Bet,100,2,0.5197,W,1,0.5197,0.476771,,,,0.064809,False
+CFB,CFB,Total,Under,cfb|401932016|totals|Under||Bovada,cfb|401932016,2026-12-16,Bovada,-103,1.97087,0.9421,W,0.970874,0.91466,0.483749,,,,0.097891,False
+CFB,CFB,Moneyline,Underdog,cfb|401874295|h2h|Indiana||Circa Sports,cfb|401874295,2026-12-18,Circa Sports,110,2.1,0.6362,L,-1,-0.6362,0.454597,0.454597,0,0,0.104903,False
+CFB,CFB,Spread,Underdog,cfb|401874295|spreads|Indiana||DraftKings,cfb|401874295,2026-12-18,DraftKings,-105,1.95238,0.8762,L,-1,-0.8762,0.488396,0.552308,0.0639121,0.130861,0.092184,False
+CFB,CFB,Moneyline,Underdog,cfb|401874405|h2h|Florida Atlantic||FanDuel,cfb|401874405,2026-12-18,FanDuel,112,2.12,1.1153,L,-1,-1.1153,0.448437,,,,0.170563,False
+CFB,CFB,Spread,Underdog,cfb|401874405|spreads|Florida Atlantic||Circa Sports,cfb|401874405,2026-12-18,Circa Sports,-110,1.90909,1.7875,L,-1,-1.7875,0.5,,,,0.16,False
+CFB,CFB,Team Total,Under,cfb|401874405|team_totals|Under|UConn|BetMGM,cfb|401874405,2026-12-18,BetMGM,-120,1.83333,1.3501,L,-1,-1.3501,0.523229,,,,0.175651,False
+CFB,CFB,Total,Under,cfb|401874405|totals|Under||Circa Sports,cfb|401874405,2026-12-18,Circa Sports,-110,1.90909,0.868,W,0.909091,0.789091,0.5,,,,0.08994,False
+CFB,CFB,Moneyline,Favorite,cfb|401874406|h2h|Alabama||Caesars,cfb|401874406,2026-12-18,Caesars,-590,1.16949,2.4809,W,0.169492,0.420492,0.843418,,,,0.101542,False
+CFB,CFB,Spread,Favorite,cfb|401874406|spreads|Alabama||Hard Rock Bet,cfb|401874406,2026-12-18,Hard Rock Bet,-115,1.86957,3.0763,L,-1,-3.0763,0.505699,,,,0.258121,False
+CFB,CFB,Team Total,Over,cfb|401874406|team_totals|Over|Alabama|FanDuel,cfb|401874406,2026-12-18,FanDuel,-122,1.81967,1.092,W,0.819672,0.895082,0.520462,,,,0.152058,False
+CFB,CFB,Team Total,Under,cfb|401874406|team_totals|Under|Cincinnati|BetMGM,cfb|401874406,2026-12-18,BetMGM,-105,1.95238,1.7101,L,-1,-1.7101,0.49179,,,,0.22895,False
+CFB,CFB,Team Total,Over,cfb|401874296|team_totals|Over|Iowa|BetOnline.ag,cfb|401874296,2026-12-19,BetOnline.ag,-115,1.86957,1.2253,W,0.869565,1.06548,0.5,0.5,0,0,0.17736,False
+CFB,CFB,Total,Over,cfb|401874296|totals|Over||BetMGM,cfb|401874296,2026-12-19,BetMGM,-115,1.86957,1.8954,W,0.869565,1.64817,0.511604,0.50821,-0.00339429,-0.00663459,0.164336,False
+CFB,CFB,Spread,Underdog,cfb|401874297|spreads|Boise State||Pinnacle,cfb|401874297,2026-12-19,Pinnacle,-101,1.9901,1.3928,L,-1,-1.3928,0.482398,0.538546,0.0561479,0.116393,0.130962,False
+CFB,CFB,Total,Under,cfb|401874297|totals|Under||DraftKings,cfb|401874297,2026-12-19,DraftKings,-108,1.92593,1.4267,L,-1,-1.4267,0.495359,0.504641,0.00928132,0.0187365,0.133621,False
+CFB,CFB,Spread,Favorite,cfb|401874298|spreads|Miami||Circa Sports,cfb|401874298,2026-12-19,Circa Sports,-110,1.90909,0.6425,L,-1,-0.6425,0.5,0.525217,0.0252167,0.0504335,0.07276,False
+CFB,CFB,Team Total,Under,cfb|401874298|team_totals|Under|Miami|theScore Bet,cfb|401874298,2026-12-19,theScore Bet,-115,1.86957,0.8643,W,0.869565,0.751565,0.5,0.5,0,0,0.13538,False
+CFB,CFB,Team Total,Under,cfb|401874298|team_totals|Under|Texas Tech|BetMGM,cfb|401874298,2026-12-19,BetMGM,-120,1.83333,1.3385,L,-1,-1.3385,0.523229,0.523229,0,0,0.174331,False
+CFB,CFB,Total,Under,cfb|401874298|totals|Under||Pinnacle,cfb|401874298,2026-12-19,Pinnacle,-106,1.9434,2.6865,L,-1,-2.6865,0.495292,0.561407,0.0661155,0.133488,0.227928,False
+CFB,CFB,Moneyline,Underdog,cfb|401874408|h2h|Western Michigan||BetRivers,cfb|401874408,2026-12-21,BetRivers,370,4.7,0.8812,L,-1,-0.8812,0.176241,,,,0.209959,False
+CFB,CFB,Spread,Underdog,cfb|401874408|spreads|Western Michigan||LowVig.ag,cfb|401874408,2026-12-21,LowVig.ag,-101,1.9901,2.4536,L,-1,-2.4536,0.488053,,,,0.209747,False
+CFB,CFB,Team Total,Under,cfb|401874408|team_totals|Under|Texas State|theScore Bet,cfb|401874408,2026-12-21,theScore Bet,-110,1.90909,1.5914,L,-1,-1.5914,0.488796,,,,0.224464,False
+CFB,CFB,Total,Under,cfb|401874408|totals|Under||Pinnacle,cfb|401874408,2026-12-21,Pinnacle,101,2.01,0.7394,L,-1,-0.7394,0.477707,,,,0.079253,False
 MLB,F5,Run Line,Underdog,f5|823933|Run Line,mlb|823933,2026-07-03,betonlineag,140,2.4,0.98,W,1.4,1.372,0.4037,,,,0.0703,True
 MLB,F5,Run Line,Favorite,f5|824659|Run Line,mlb|824659,2026-07-03,betonlineag,115,2.15,1.67,L,-1,-1.67,0.4514,,,,0.1029,True
 MLB,F5,Run Line,Underdog,f5|822716|Run Line,mlb|822716,2026-07-04,mybookieag,109,2.09,0.81,L,-1,-0.81,0.4673,,,,0.0533,True
