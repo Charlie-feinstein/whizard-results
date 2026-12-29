@@ -1083,6 +1083,26 @@ CFB,CFB,Team Total,Under,cfb|401915245|team_totals|Under|Stanford|BetOnline.ag,c
 CFB,CFB,Total,Under,cfb|401915245|totals|Under||Caesars,cfb|401915245,2026-12-23,Caesars,-106,1.9434,1.7116,L,-1,-1.7116,0.490717,,,,0.156783,False
 CFB,CFB,Total,Under,cfb|401874415|totals|Under||Pinnacle,cfb|401874415,2026-12-24,Pinnacle,100,2,1.6065,L,-1,-1.6065,0.478947,,,,0.149573,False
 CFB,CFB,Total,Under,cfb|401874416|totals|Under||BetMGM,cfb|401874416,2026-12-24,BetMGM,-102,1.98039,1.2704,L,-1,-1.2704,0.481425,,,,0.124155,False
+CFB,CFB,Spread,Favorite,cfb|401874417|spreads|Northwestern||Hard Rock Bet,cfb|401874417,2026-12-26,Hard Rock Bet,-105,1.95238,0.7024,W,0.952381,0.668952,0.488396,0.469098,-0.0192974,-0.0395118,0.078624,False
+CFB,CFB,Total,Under,cfb|401874417|totals|Under||Hard Rock Bet,cfb|401874417,2026-12-26,Hard Rock Bet,-105,1.95238,0.5912,W,0.952381,0.563048,0.488396,0.5,0.0116045,0.0237604,0.069944,False
+CFB,CFB,Moneyline,Underdog,cfb|401874418|h2h|Pittsburgh||Circa Sports,cfb|401874418,2026-12-26,Circa Sports,280,3.8,0.4365,L,-1,-0.4365,0.240558,,,,0.103002,False
+CFB,CFB,Spread,Underdog,cfb|401874418|spreads|Pittsburgh||theScore Bet,cfb|401874418,2026-12-26,theScore Bet,-105,1.95238,0.7314,L,-1,-0.7314,0.488396,,,,0.080884,False
+CFB,CFB,Team Total,Under,cfb|401874418|team_totals|Under|Pittsburgh|BetMGM,cfb|401874418,2026-12-26,BetMGM,-108,1.92593,0.9657,W,0.925926,0.894167,0.497663,0.616012,0.118349,0.23781,0.137637,False
+CFB,CFB,Total,Under,cfb|401874418|totals|Under||BetRivers,cfb|401874418,2026-12-26,BetRivers,-108,1.92593,1.6272,W,0.925926,1.50667,0.493088,0.554969,0.0618806,0.125496,0.151312,False
+CFB,CFB,Moneyline,Underdog,cfb|401874419|h2h|Illinois||Fanatics,cfb|401874419,2026-12-26,Fanatics,200,3,1.0412,W,2,2.0824,0.307489,0.276578,-0.0309105,-0.100526,0.199371,False
+CFB,CFB,Spread,Underdog,cfb|401874419|spreads|Illinois||LowVig.ag,cfb|401874419,2026-12-26,LowVig.ag,-101,1.9901,2.1679,W,0.990099,2.14644,0.488053,0.474783,-0.0132693,-0.0271883,0.187007,False
+CFB,CFB,Team Total,Over,cfb|401874419|team_totals|Over|Illinois|theScore Bet,cfb|401874419,2026-12-26,theScore Bet,-110,1.90909,1.2529,W,0.909091,1.139,0.488796,,,,0.184164,False
+CFB,CFB,Team Total,Under,cfb|401874419|team_totals|Under|North Carolina|BetMGM,cfb|401874419,2026-12-26,BetMGM,-115,1.86957,0.9221,W,0.869565,0.801826,0.511604,0.502337,-0.00926747,-0.0181145,0.130496,False
+CFB,CFB,Moneyline,Underdog,cfb|401874420|h2h|Central Michigan||BetOnline.ag,cfb|401874420,2026-12-26,BetOnline.ag,153,2.53,1.0844,L,-1,-1.0844,0.377623,0.352482,-0.0251409,-0.0665768,0.181577,False
+CFB,CFB,Spread,Underdog,cfb|401874420|spreads|Central Michigan||LowVig.ag,cfb|401874420,2026-12-26,LowVig.ag,-101,1.9901,1.9865,L,-1,-1.9865,0.488053,0.470017,-0.0180357,-0.0369544,0.172567,False
+CFB,CFB,Team Total,Over,cfb|401874420|team_totals|Over|Central Michigan|Hard Rock Bet,cfb|401874420,2026-12-26,Hard Rock Bet,-115,1.86957,1.1637,W,0.869565,1.01191,0.489168,,,,0.181032,False
+CFB,CFB,Team Total,Under,cfb|401874420|team_totals|Under|Marshall|BetMGM,cfb|401874420,2026-12-26,BetMGM,-108,1.92593,0.9617,L,-1,-0.9617,0.497663,0.523229,0.025566,0.0513722,0.137157,False
+CFB,CFB,Total,Over,cfb|401874422|totals|Over||Pinnacle,cfb|401874422,2026-12-26,Pinnacle,-109,1.91743,0.921,L,-1,-0.921,0.5,0.5,0,0,0.09204,False
+CFB,CFB,Moneyline,Underdog,cfb|401874423|h2h|Army||Caesars,cfb|401874423,2026-12-28,Caesars,110,2.1,0.616,W,1.1,0.6776,0.454597,,,,0.102263,False
+CFB,CFB,Spread,Underdog,cfb|401874423|spreads|Army||DraftKings,cfb|401874423,2026-12-28,DraftKings,-102,1.98039,0.9851,W,0.980392,0.965784,0.481425,,,,0.101555,False
+CFB,CFB,Team Total,Under,cfb|401874423|team_totals|Under|Virginia Tech|Caesars,cfb|401874423,2026-12-28,Caesars,-110,1.90909,1.4755,W,0.909091,1.34136,0.488796,,,,0.210664,False
+CFB,CFB,Total,Under,cfb|401874423|totals|Under||Hard Rock Bet,cfb|401874423,2026-12-28,Hard Rock Bet,-115,1.86957,1.0196,L,-1,-1.0196,0.511604,,,,0.099156,False
+CFB,CFB,Total,Under,cfb|401915453|totals|Under||LowVig.ag,cfb|401915453,2026-12-28,LowVig.ag,-108,1.92593,1.1628,W,0.925926,1.07667,0.5,,,,0.10868,False
 MLB,F5,Run Line,Underdog,f5|823933|Run Line,mlb|823933,2026-07-03,betonlineag,140,2.4,0.98,W,1.4,1.372,0.4037,,,,0.0703,True
 MLB,F5,Run Line,Favorite,f5|824659|Run Line,mlb|824659,2026-07-03,betonlineag,115,2.15,1.67,L,-1,-1.67,0.4514,,,,0.1029,True
 MLB,F5,Run Line,Underdog,f5|822716|Run Line,mlb|822716,2026-07-04,mybookieag,109,2.09,0.81,L,-1,-0.81,0.4673,,,,0.0533,True
